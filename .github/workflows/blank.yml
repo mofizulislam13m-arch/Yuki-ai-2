@@ -36,7 +36,7 @@ jobs:
       - name: Extract YUKI ZIP
         run: |
           mkdir -p extracted
-          unzip -o yuki-android-voice.zip -d extracted
+          unzip -o YUKI-AI-female-voice-source.zip -d extracted
 
           echo "ZIP extracted successfully"
           find extracted -maxdepth 4 -type f | head -100
